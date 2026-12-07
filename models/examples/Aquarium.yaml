@@ -1,0 +1,7 @@
+name: Aquarium
+instanceOf: Core:Model
+elements:
+  - name: Bassin
+    instanceOf: Core:Class
+    extends:
+      - Core:RootElement

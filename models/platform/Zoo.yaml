@@ -1,0 +1,7 @@
+name: Zoo
+instanceOf: Core:Model
+elements:
+  - name: Enclos
+    instanceOf: Core:Class
+    extends:
+      - Core:RootElement

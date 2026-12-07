@@ -1,0 +1,21 @@
+name: Musee
+instanceOf: Core:Model
+elements:
+  - name: salles
+    instanceOf: Core:Package
+    elements:
+      - name: Salle
+        instanceOf: Core:Class
+        extends:
+          - Core:RootElement
+        properties:
+          - name: etage
+            instanceOf: Core:PrimitiveProperty
+            type: Core:Number
+  - name: oeuvres
+    instanceOf: Core:Package
+    elements:
+      - name: Tableau
+        instanceOf: Core:Class
+        extends:
+          - Core:RootElement
